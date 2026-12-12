@@ -1,7 +1,7 @@
 version = 1
 
 [[annotations]]
-path = ["README.md", "README.ru.md", "MANIFEST.json", "REUSE.toml", "**/README.md"]
+path = ["README.md", "README.ru.md", "README.zh.md", "MANIFEST.json", "REUSE.toml", "**/README.md"]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 Sikkatu"
 SPDX-License-Identifier = "AGPL-3.0-or-later"
@@ -13,10 +13,28 @@ SPDX-FileCopyrightText = "buildingSMART International"
 SPDX-License-Identifier = "CC-BY-4.0"
 
 [[annotations]]
-path = ["ifc/medical-dental-clinic/Clinic_Architectural.ifc", "ifc/medical-dental-clinic/Clinic_Structural.ifc", "ifc/medical-dental-clinic/Clinic_Electrical.ifc", "ifc/medical-dental-clinic/Clinic_HVAC.ifc", "previews/Clinic_Architectural.png", "previews/Clinic_Structural.png", "previews/Clinic_Electrical.png", "previews/Clinic_HVAC.png"]
+path = ["ifc/medical-dental-clinic/Clinic_Architectural.ifc", "ifc/medical-dental-clinic/Clinic_Structural.ifc", "ifc/medical-dental-clinic/Clinic_Electrical.ifc", "ifc/medical-dental-clinic/Clinic_HVAC.ifc", "ifc/medical-dental-clinic/Clinic_Plumbing.ifc", "previews/Clinic_Architectural.png", "previews/Clinic_Structural.png", "previews/Clinic_Electrical.png", "previews/Clinic_HVAC.png", "previews/Clinic_Plumbing.png"]
 precedence = "override"
 SPDX-FileCopyrightText = "buildingSMART International"
 SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["ifc/esplan-estonia/1807_EP_AR_v18.ifc", "previews/1807_EP_AR_v18.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "Esplan"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["ifc/gymzaal-amersfoort/example project location.ifc", "previews/example_project_location.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "Contributors of the buildingSMART Community Sample Test Files"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["ifc/chesapeake-bay-bridge-tunnel/chesapeake_bay_bridge_tunnel_4x3.ifc", "ifc/chesapeake-bay-bridge-tunnel/LICENSE"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 buildingSMART Community Projects"
+SPDX-License-Identifier = "MIT"
 
 [[annotations]]
 path = ["ifc/simple-scene/Building-Architecture.ifc", "ifc/simple-scene/Building-Hvac.ifc", "ifc/simple-scene/Infra-Plumbing.ifc", "ifc/simple-scene/Infra-Electrical.ifc", "previews/Building-Architecture.png", "previews/Building-Hvac.png", "previews/Infra-Plumbing.png", "previews/Infra-Electrical.png"]
@@ -31,10 +49,34 @@ SPDX-FileCopyrightText = "Institute for Automation and Applied Informatics (IAI)
 SPDX-License-Identifier = "LicenseRef-KIT-IFC-Examples"
 
 [[annotations]]
-path = ["dwg-dxf/libredwg-example/example_2000.dwg", "dwg-dxf/libredwg-example/example_2000.dxf", "dwg-dxf/libredwg-example/example_2018.dwg", "dwg-dxf/libredwg-example/example_2018.dxf", "dwg-dxf/libredwg-example/Point.dwg", "previews/example_2018.png", "previews/example_2018.png"]
+path = ["dwg-dxf/libredwg-example/example_r13.dwg", "dwg-dxf/libredwg-example/example_r14.dwg", "dwg-dxf/libredwg-example/example_2000.dwg", "dwg-dxf/libredwg-example/example_2004.dwg", "dwg-dxf/libredwg-example/example_2007.dwg", "dwg-dxf/libredwg-example/example_2010.dwg", "dwg-dxf/libredwg-example/example_2013.dwg", "dwg-dxf/libredwg-example/example_2018.dwg", "dwg-dxf/libredwg-example/example_2000.dxf", "dwg-dxf/libredwg-example/example_2018.dxf", "dwg-dxf/libredwg-example/sample_2000.dwg", "dwg-dxf/libredwg-example/sample_2018.dwg", "dwg-dxf/libredwg-example/Point.dwg", "previews/example_2018.png", "previews/example_2018.png"]
 precedence = "override"
 SPDX-FileCopyrightText = "LibreDWG contributors"
 SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = ["dwg-dxf/acadsharp/sample_AC1014.dwg", "dwg-dxf/acadsharp/sample_AC1015.dwg", "dwg-dxf/acadsharp/sample_AC1018.dwg", "dwg-dxf/acadsharp/sample_AC1021.dwg", "dwg-dxf/acadsharp/sample_AC1024.dwg", "dwg-dxf/acadsharp/sample_AC1027.dwg", "dwg-dxf/acadsharp/sample_AC1032.dwg", "dwg-dxf/acadsharp/sample_AC1009_ascii.dxf", "dwg-dxf/acadsharp/LICENSE"]
+precedence = "override"
+SPDX-FileCopyrightText = "2021 Albert Domenech"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["dwg-dxf/qcad/bracket.dxf", "dwg-dxf/qcad/flange.dxf", "dwg-dxf/qcad/example00.dxf", "dwg-dxf/qcad/example01.dxf", "dwg-dxf/qcad/projection.dxf", "dwg-dxf/qcad/isometric_grid.dxf", "dwg-dxf/qcad/entities.dxf", "dwg-dxf/qcad/colors.dxf", "dwg-dxf/qcad/linetypes.dxf", "dwg-dxf/qcad/lineweights.dxf", "dwg-dxf/qcad/din_a3_inch_landscape.dwg", "dwg-dxf/qcad/din_a3_inch_portrait.dwg", "dwg-dxf/qcad/din_a3_foot_landscape.dwg", "previews/bracket.png", "previews/flange.png", "previews/example01.png", "previews/isometric_grid.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "RibbonSoft GmbH"
+SPDX-License-Identifier = "GPL-3.0-only"
+
+[[annotations]]
+path = ["dxf/librecad-library/architect/Bathroom-basin-V.dxf", "dxf/librecad-library/architect/Bathroom-bath-E.dxf", "dxf/librecad-library/architect/Bathroom-bath-V.dxf", "dxf/librecad-library/architect/Bathroom-sink-E.dxf", "dxf/librecad-library/architect/Bathroom-toilet-E.dxf", "dxf/librecad-library/architect/Bathroom-toilet-V.dxf", "dxf/librecad-library/architect/Bed-double-E.dxf", "dxf/librecad-library/architect/Bed-single-V.dxf", "dxf/librecad-library/architect/Breakfast-bar-E.dxf", "dxf/librecad-library/architect/Chair-lounger-E.dxf", "dxf/librecad-library/architect/Chair-round-V.dxf", "dxf/librecad-library/architect/Chair-roundback-E.dxf", "dxf/librecad-library/architect/Chair-sofa-E.dxf", "dxf/librecad-library/architect/Chair-sofa-V.dxf", "dxf/librecad-library/architect/Complete-Lib-E.dxf", "dxf/librecad-library/architect/Complete-Lib-V.dxf", "dxf/librecad-library/architect/Kitchen-cooker-V.dxf", "dxf/librecad-library/architect/Kitchen-fridge-V.dxf", "dxf/librecad-library/architect/Kitchen-sink-E.dxf", "dxf/librecad-library/architect/Kitchen-sink-V.dxf", "dxf/librecad-library/architect/Kitchen-worktop-V.dxf", "dxf/librecad-library/architect/Table-bed-E.dxf", "dxf/librecad-library/architect/Table-bed-V.dxf", "dxf/librecad-library/architect/Table-coffee-E.dxf", "dxf/librecad-library/architect/Table-coffee-V.dxf", "dxf/librecad-library/architect/Table-dining-E.dxf", "dxf/librecad-library/architect/Table-drawers-V.dxf", "dxf/librecad-library/architect/Table-dresser-E.dxf", "dxf/librecad-library/architect/Table-round-V.dxf", "dxf/librecad-library/architect/Television-E.dxf", "dxf/librecad-library/architect/Wardrobe-E.dxf", "dxf/librecad-library/doors/d1.dxf", "dxf/librecad-library/doors/d2.dxf", "dxf/librecad-library/doors/d3.dxf", "dxf/librecad-library/doors/d4.dxf", "dxf/librecad-library/misc/screw.dxf", "dxf/librecad-library/misc/t-part.dxf", "dxf/librecad-library/sheets/A3H.dxf", "dxf/librecad-library/sheets/A4H.dxf"]
+precedence = "override"
+SPDX-FileCopyrightText = "LibreCAD contributors"
+SPDX-License-Identifier = "GPL-2.0-only"
+
+[[annotations]]
+path = ["dwg/freecad-library/surgical_mask_strap.dwg", "previews/surgical_mask_strap.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "BERSERK (berserkdesign)"
+SPDX-License-Identifier = "CC-BY-3.0"
 
 [[annotations]]
 path = ["dxf/ezdxf/3dsolids.dxf", "dxf/ezdxf/3dface.dxf", "dxf/ezdxf/dimension_in_block.dxf", "dxf/ezdxf/dimension_in_nested_blocks.dxf", "dxf/ezdxf/multi_insert_with_attribs.dxf", "previews/3dsolids.png", "dxf/ezdxf/LICENSE"]
